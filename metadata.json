@@ -1,0 +1,5 @@
+{
+  "name": "Spring AI RAG Explorer",
+  "description": "A React-based frontend implementation of the Spring AI RAG Chatbot TP. Upload documents, index them, and perform retrieval-augmented generation queries using Gemini API.",
+  "requestFramePermissions": []
+}
